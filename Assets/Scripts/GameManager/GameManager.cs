@@ -12,7 +12,15 @@ public class GameManager : SingletonMonobehaviour<GameManager>
         // TODO: Figure out Refreshrate setting
         Screen.SetResolution(1920, 1080, FullScreenMode.FullScreenWindow);
 
-        // Set starting weather
-        currentWeather = Weather.dry;
+        LoadResourceData();
+    }
+
+    private void LoadResourceData()
+    {
+        var playerResources = SaveLoadSystem.LoadData<PlayerResources>(PlayerKeys.RESOURCE_DATA);
+
+        foreach (var resourceData in playerResources.resources)
+        {
+        }
     }
 }
