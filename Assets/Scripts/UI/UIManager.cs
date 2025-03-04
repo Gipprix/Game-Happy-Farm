@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -9,6 +10,7 @@ public class UIManager : SingletonMonobehaviour<UIManager>
     [SerializeField] private GameObject pauseMenu = null;
     [SerializeField] private GameObject[] menuTabs = null;
     [SerializeField] private Button[] menuButtons = null;
+    [SerializeField] private ResourceUI[] _resourceUI;
 
     public bool PauseMenuOn {  get => _pauseMenuOn; set => _pauseMenuOn=value; }
 
@@ -106,7 +108,7 @@ public class UIManager : SingletonMonobehaviour<UIManager>
 
     public void SwitchPauseMenuTab(int tabNum)
     {
-        for(int i = 0;i < menuTabs.Length;i++) 
+        for(int i = 0;i < menuTabs.Length;i++)
         { 
             if (i != tabNum)
             {
@@ -124,5 +126,12 @@ public class UIManager : SingletonMonobehaviour<UIManager>
     public void QuitGame()
     {
         Application.Quit();
+    }
+
+    [Serializable]
+    public class ResourceUI
+    {
+        public ResourceType resourceType;
+        public Sprite icon;
     }
 }
