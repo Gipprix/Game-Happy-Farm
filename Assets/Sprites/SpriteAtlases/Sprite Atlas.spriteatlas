@@ -96,6 +96,7 @@ SpriteAtlas:
     - 2d0dfd935517f7049a9ec156af517511: 4005202913230342895
     - 2d0dfd935517f7049a9ec156af517511: 5613540868099651934
     - 2d0dfd935517f7049a9ec156af517511: -2514537956183521370
+    - 1d01e2e3c72fc484389f931d6e49358e: 21300000
     - fec47794c20ce834da941a7b4e8caa07: -6853649311568494795
     - fec47794c20ce834da941a7b4e8caa07: 1549225131909812281
     - fec47794c20ce834da941a7b4e8caa07: -2634811762275802146
@@ -829,6 +830,7 @@ SpriteAtlas:
     - bb8f3b9df11bcfd498bc1a389915f9f6: 21300000
     - b2eff0cde9f776947b747c1a4cc96406: 21300000
     - d1488fdd7509cda4f9b89da8bb3c5a68: 21300000
+    - 5df92d1ec54a70b4a92841d6d675f673: 21300000
     - ffd3a07e9702a614284d1e5a4be9f532: 21300000
     - afba78ae84664a941a55c31758ab5cf9: 1814301352343478109
     - afba78ae84664a941a55c31758ab5cf9: -7429651265933631045
@@ -943,6 +945,7 @@ SpriteAtlas:
   - {fileID: 4005202913230342895, guid: 2d0dfd935517f7049a9ec156af517511, type: 3}
   - {fileID: 5613540868099651934, guid: 2d0dfd935517f7049a9ec156af517511, type: 3}
   - {fileID: -2514537956183521370, guid: 2d0dfd935517f7049a9ec156af517511, type: 3}
+  - {fileID: 21300000, guid: 1d01e2e3c72fc484389f931d6e49358e, type: 3}
   - {fileID: -6853649311568494795, guid: fec47794c20ce834da941a7b4e8caa07, type: 3}
   - {fileID: 1549225131909812281, guid: fec47794c20ce834da941a7b4e8caa07, type: 3}
   - {fileID: -2634811762275802146, guid: fec47794c20ce834da941a7b4e8caa07, type: 3}
@@ -1676,6 +1679,7 @@ SpriteAtlas:
   - {fileID: 21300000, guid: bb8f3b9df11bcfd498bc1a389915f9f6, type: 3}
   - {fileID: 21300000, guid: b2eff0cde9f776947b747c1a4cc96406, type: 3}
   - {fileID: 21300000, guid: d1488fdd7509cda4f9b89da8bb3c5a68, type: 3}
+  - {fileID: 21300000, guid: 5df92d1ec54a70b4a92841d6d675f673, type: 3}
   - {fileID: 21300000, guid: ffd3a07e9702a614284d1e5a4be9f532, type: 3}
   - {fileID: 1814301352343478109, guid: afba78ae84664a941a55c31758ab5cf9, type: 3}
   - {fileID: -7429651265933631045, guid: afba78ae84664a941a55c31758ab5cf9, type: 3}
@@ -1789,6 +1793,7 @@ SpriteAtlas:
   - Butch_Portrait_0
   - Butch_Portrait_1
   - Butch_Portrait_2
+  - Gem
   - effects_8
   - effects_9
   - effects_6
@@ -2522,6 +2527,7 @@ SpriteAtlas:
   - popup_element_36
   - InventoryHighlight
   - PauseScreenSelectedTab
+  - popup_element_4
   - Stone2Seed
   - Butch_14
   - Butch_19
