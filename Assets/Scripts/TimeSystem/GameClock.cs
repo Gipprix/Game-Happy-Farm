@@ -1,4 +1,5 @@
-﻿using TMPro;
+﻿using System;
+using TMPro;
 using UnityEngine;
 
 
@@ -6,8 +7,6 @@ public class GameClock : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI timeText = null;
     [SerializeField] private TextMeshProUGUI dateText = null;
-    [SerializeField] private TextMeshProUGUI seasonText = null;
-    [SerializeField] private TextMeshProUGUI yearText = null;
 
 
     private void OnEnable()
@@ -22,21 +21,11 @@ public class GameClock : MonoBehaviour
 
     private void UpdateGameTime(int gameYear, Season gameSeason, int gameDay, string gameDayOfWeek, int gameHour, int gameMinute, int gameSecond)
     {
-        // Update time
+        gameMinute -= (gameMinute % 10);
 
-        gameMinute = gameMinute - (gameMinute % 10);
-
-        string ampm = "";
+        var amOrPm = gameHour >= 12 ? " pm" : " am";
         string minute;
 
-        if (gameHour >= 12)
-        {
-            ampm = " pm";
-        }
-        else
-        {
-            ampm = " am";
-        }
 
         if (gameHour >= 13)
         {
@@ -45,20 +34,17 @@ public class GameClock : MonoBehaviour
 
         if (gameMinute < 10)
         {
-            minute = "0" + gameMinute.ToString();
+            minute = "0" + gameMinute;
         }
         else
         {
             minute = gameMinute.ToString();
         }
 
-        string time = gameHour.ToString() + " : " + minute + ampm;
+        string time = gameHour + " : " + minute + amOrPm;
 
 
         timeText.SetText(time);
-        dateText.SetText(gameDayOfWeek + ". " + gameDay.ToString());
-        seasonText.SetText(gameSeason.ToString());
-        yearText.SetText("Year " + gameYear);
+        dateText.SetText(gameDayOfWeek + ". " + gameDay + ". " + DateTime.Now.Year);
     }
-
 }
