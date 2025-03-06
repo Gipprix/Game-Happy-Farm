@@ -1,19 +1,31 @@
 ﻿using System;
 using System.Collections.Generic;
+using Cysharp.Threading.Tasks;
 using UnityEngine;
 
 public class WeatherManager : SingletonMonobehaviour<WeatherManager>
 {
     [SerializeField] private List<WeatherData> _weatherList;
+    [SerializeField] private int _delay;
 
     private void Start()
+    {
+        RandomWeatherByCycles().Forget();
+    }
+
+    private async UniTaskVoid RandomWeatherByCycles()
     {
         var weatherRandom = GetRandomWeather();
 
         foreach (var weatherData in _weatherList)
         {
-            weatherData.particleSystem.gameObject.SetActive(weatherRandom.weatherType == weatherData.weatherType);
+            var isWeatherRandom = weatherRandom.weatherType == weatherData.weatherType;
+            weatherData.particleSystem.gameObject.SetActive(isWeatherRandom);
         }
+
+        await UniTask.Delay(_delay);
+
+        RandomWeatherByCycles().Forget();
     }
 
     public WeatherData GetRandomWeather()
