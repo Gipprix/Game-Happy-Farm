@@ -4050,7 +4050,7 @@ AudioSource:
     type: 2}
   m_audioClip: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.1
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -4417,8 +4417,8 @@ Camera:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 1
-    height: 0.9998888
+    width: 0.99145305
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -8587,7 +8587,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 36.541702, y: -14.699997}
+  m_AnchoredPosition: {x: 36.541687, y: -14.699982}
   m_SizeDelta: {x: 50.3934, y: 16}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &917187532
@@ -8603,7 +8603,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.1509434, g: 0, b: 0, a: 0.6313726}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -9040,8 +9040,8 @@ MonoBehaviour:
   so_soundList: {fileID: 11400000, guid: 076a8f6c4ce2a704baa833a0510aafd5, type: 2}
   so_sceneSoundsList: {fileID: 11400000, guid: dd7eb118f3bd77f47a34ac351f81d103, type: 2}
   defaultSceneMusicPlayTimeSeconds: 120
-  sceneMusicStartMinSecs: 20
-  sceneMusicStartMaxSecs: 40
+  sceneMusicStartMinSecs: 2
+  sceneMusicStartMaxSecs: 3
   musicTransitionSecs: 8
 --- !u!1 &980548591
 GameObject:
@@ -10613,7 +10613,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1234951871
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12557,7 +12557,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1388585249
 Transform:
   m_ObjectHideFlags: 0
@@ -13640,7 +13640,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.1509434, g: 0, b: 0, a: 0.6313726}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

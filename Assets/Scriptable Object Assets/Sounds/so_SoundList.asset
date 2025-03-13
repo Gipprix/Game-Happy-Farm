@@ -122,14 +122,14 @@ MonoBehaviour:
     soundPitchRandomVariationMax: 1
     soundVolume: 0.75
   - soundName: 2000
-    soundClip: {fileID: 8300000, guid: 2b541905ca3cd9347a56ffc11193c35a, type: 3}
+    soundClip: {fileID: 8300000, guid: e6dac469762dd47499be0581b633b154, type: 3}
     soundDescription: 
     soundPitchRandomVariationMin: 1
     soundPitchRandomVariationMax: 1
-    soundVolume: 0.55
+    soundVolume: 1
   - soundName: 2010
-    soundClip: {fileID: 8300000, guid: eaaabf775115a9642a03f6fcf4dda6a7, type: 3}
+    soundClip: {fileID: 8300000, guid: e6dac469762dd47499be0581b633b154, type: 3}
     soundDescription: 
     soundPitchRandomVariationMin: 1
     soundPitchRandomVariationMax: 1
-    soundVolume: 0.55
+    soundVolume: 1
