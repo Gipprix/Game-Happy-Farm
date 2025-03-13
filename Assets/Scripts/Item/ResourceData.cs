@@ -1,17 +1,14 @@
 [System.Serializable]
 public struct ResourceData
 {
-    public string type;
+    public ResourceType type;
+    public int id;
     public int amount;
 
-    public ResourceData(ResourceType type, int amount)
+    public ResourceData(ResourceType type, int id , int amount)
     {
-        this.type = type.ToString();
+        this.type = type;
         this.amount = amount;
-    }
-
-    public ResourceType GetResourceType()
-    {
-        return (ResourceType)System.Enum.Parse(typeof(ResourceType), type);
+        this.id = id;
     }
 }

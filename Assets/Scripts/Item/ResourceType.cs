@@ -3,4 +3,5 @@
     Gold = 0,
     Gem,
     Axe,
+    Seed,
 }

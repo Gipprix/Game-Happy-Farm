@@ -26,6 +26,9 @@ MonoBehaviour:
     canBeDropped: 1
     canBeEaten: 0
     canBeCarried: 1
+    price:
+      type: Gold
+      amount: 2
   - itemCode: 10001
     itemType: 1
     itemDescription: Pumpkin
@@ -39,6 +42,9 @@ MonoBehaviour:
     canBeDropped: 1
     canBeEaten: 1
     canBeCarried: 1
+    price:
+      type: 
+      amount: 0
   - itemCode: 10002
     itemType: 1
     itemDescription: Corn
@@ -52,6 +58,9 @@ MonoBehaviour:
     canBeDropped: 1
     canBeEaten: 1
     canBeCarried: 1
+    price:
+      type: 
+      amount: 0
   - itemCode: 10003
     itemType: 2
     itemDescription: A Basic Watering Can
@@ -65,6 +74,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10004
     itemType: 3
     itemDescription: A Basic Hoe
@@ -78,6 +90,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10005
     itemType: 4
     itemDescription: A Basic Axe
@@ -90,6 +105,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10006
     itemType: 0
     itemDescription: Parsnip Seed
@@ -102,6 +120,9 @@ MonoBehaviour:
     canBeDropped: 1
     canBeEaten: 0
     canBeCarried: 1
+    price:
+      type: 
+      amount: 0
   - itemCode: 10007
     itemType: 1
     itemDescription: Parsnip
@@ -114,6 +135,9 @@ MonoBehaviour:
     canBeDropped: 1
     canBeEaten: 1
     canBeCarried: 1
+    price:
+      type: 
+      amount: 0
   - itemCode: 10008
     itemType: 1
     itemDescription: Wood
@@ -127,6 +151,9 @@ MonoBehaviour:
     canBeDropped: 1
     canBeEaten: 0
     canBeCarried: 1
+    price:
+      type: 
+      amount: 0
   - itemCode: 10009
     itemType: 0
     itemDescription: Blue Spruce Pine Cone
@@ -139,6 +166,9 @@ MonoBehaviour:
     canBeDropped: 1
     canBeEaten: 0
     canBeCarried: 1
+    price:
+      type: 
+      amount: 0
   - itemCode: 10010
     itemType: 0
     itemDescription: Canyon Oak Tree Stump
@@ -152,6 +182,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10011
     itemType: 0
     itemDescription: Blue Spruce Tree Stump
@@ -165,6 +198,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10012
     itemType: 7
     itemDescription: Wicker Basket
@@ -177,6 +213,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10013
     itemType: 5
     itemDescription: A Basic Pickaxe
@@ -189,6 +228,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10014
     itemType: 0
     itemDescription: Stone 1 Seed
@@ -201,6 +243,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10015
     itemType: 1
     itemDescription: Stone
@@ -213,6 +258,9 @@ MonoBehaviour:
     canBeDropped: 1
     canBeEaten: 0
     canBeCarried: 1
+    price:
+      type: 
+      amount: 0
   - itemCode: 10016
     itemType: 0
     itemDescription: Stone 2 Seed
@@ -225,6 +273,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10017
     itemType: 6
     itemDescription: A Basic Scythe For Reaping
@@ -237,6 +288,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10018
     itemType: 8
     itemDescription: Grass1
@@ -249,6 +303,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10019
     itemType: 8
     itemDescription: Grass2
@@ -261,6 +318,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10020
     itemType: 1
     itemDescription: Weed
@@ -273,6 +333,9 @@ MonoBehaviour:
     canBeDropped: 1
     canBeEaten: 0
     canBeCarried: 1
+    price:
+      type: 
+      amount: 0
   - itemCode: 10021
     itemType: 8
     itemDescription: Prickly Cactus
@@ -285,6 +348,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10022
     itemType: 9
     itemDescription: Chair
@@ -297,6 +363,9 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0
   - itemCode: 10023
     itemType: 9
     itemDescription: Table
@@ -309,3 +378,6 @@ MonoBehaviour:
     canBeDropped: 0
     canBeEaten: 0
     canBeCarried: 0
+    price:
+      type: 
+      amount: 0

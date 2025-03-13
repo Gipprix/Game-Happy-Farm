@@ -4,6 +4,7 @@ using UnityEngine;
 [System.Serializable]
 public class ItemDetails 
 {
+    public ResourceData resourceData;
     public int itemCode;
     public ItemType itemType;
     public string itemDescription;
